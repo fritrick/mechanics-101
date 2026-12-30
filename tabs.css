@@ -1,0 +1,52 @@
+#tabs {
+  display: flex;
+  gap: 5px;
+  background: #eff2f5;
+  border-radius: 11px;
+  padding: 4px;
+  margin-left: 12px;
+}
+#tabs a {
+  color: #516173;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font: bold 14px Arial;
+  white-space: nowrap;
+}
+#tabs a:hover {
+  background: #e3e8ec;
+}
+#tabs a[aria-current] {
+  background: white;
+  color: #192635;
+  box-shadow: 0 1px 4px #142c4926;
+}
+@media (max-width: 720px) {
+  header {
+    gap: 5px;
+  }
+  header strong,
+  header b {
+    display: none;
+  }
+  #tabs {
+    margin: 0;
+  }
+  #tabs a {
+    font-size: 12px;
+    padding: 8px;
+  }
+  header button {
+    padding: 6px;
+  }
+}
+@media (max-height: 620px) {
+  body.engine header {
+    display: flex;
+    height: 42px;
+  }
+  body.engine main {
+    height: calc(100dvh - 42px);
+  }
+}
